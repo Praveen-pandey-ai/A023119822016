@@ -1,0 +1,17 @@
+{
+  "name": "logging-middleware",
+  "version": "1.0.0",
+  "description": "Reusable logging middleware for frontend applications",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["logging", "middleware", "frontend"],
+  "author": "AFFORDMED",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^4.9.0"
+  }
+} 
